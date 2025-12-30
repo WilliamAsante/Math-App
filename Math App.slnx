@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="GameFunctions/GameFunctions.csproj" />
+  <Project Path="Math App/Math App.csproj" />
+</Solution>
